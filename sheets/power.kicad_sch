@@ -2286,6 +2286,12 @@
 			(uuid "980ad143-94ea-454a-855d-74ae71bba849")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR08")
@@ -2380,6 +2386,12 @@
 			(uuid "c016019a-a96e-427d-8850-8187c52568a0")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "U2")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "U2")
@@ -2459,6 +2471,12 @@
 			(uuid "77de9e3d-4fcb-475c-bea2-38d5d35529b8")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#FLG01")
@@ -2552,6 +2570,12 @@
 			(uuid "f3a1c02c-8d70-4f65-be3f-9a4c3f828065")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C2")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C2")
@@ -2630,6 +2654,12 @@
 			(uuid "051b8642-0741-4a3d-978e-238f54f6765a")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR02")
@@ -2708,6 +2738,12 @@
 			(uuid "76673195-8241-41e2-bd3b-3f6e5a167e76")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR01")
@@ -2786,6 +2822,12 @@
 			(uuid "39a98484-511d-4392-87c5-aa8cddbe20c8")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#FLG03")
@@ -2864,6 +2906,12 @@
 			(uuid "d661e7b1-d059-4870-956e-ddd065eb9aef")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR05")
@@ -2957,6 +3005,12 @@
 			(uuid "a4f9d57a-7fb6-4c79-91d2-7c41eafa61da")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C3")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C3")
@@ -3035,6 +3089,12 @@
 			(uuid "38b96e4c-e5cb-4316-91b7-82fea8b23800")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR011")
@@ -3113,6 +3173,12 @@
 			(uuid "c9d7c4dd-3935-428d-a0f4-a48955ba018d")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#FLG02")
@@ -3206,6 +3272,12 @@
 			(uuid "7aee063a-c6f4-48c8-8270-8abdbe75e54d")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C1")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C1")
@@ -3296,6 +3368,12 @@
 			(uuid "8450c7fe-d7a7-4a1f-883c-b954b9c632fd")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "L1")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "L1")
@@ -3389,6 +3467,12 @@
 			(uuid "a26dff7b-ddce-45e2-93ac-6edc0e835a77")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C7")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C7")
@@ -3482,6 +3566,12 @@
 			(uuid "12bc6d93-b13c-4482-a349-b3ccc918a5e8")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C8")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C8")
@@ -3560,6 +3650,12 @@
 			(uuid "23405bc4-aab3-446f-94cf-65f2be74a151")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR013")
@@ -3638,6 +3734,12 @@
 			(uuid "8a4bedba-bef7-4f89-a442-519d572ba498")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR04")
@@ -3716,6 +3818,12 @@
 			(uuid "f2690089-2983-4fca-b4e0-0d35d105f6b8")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR010")
@@ -3794,6 +3902,12 @@
 			(uuid "ae5d4365-a4ad-42aa-860b-10503fbca0aa")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR09")
@@ -3872,6 +3986,12 @@
 			(uuid "a7b096ec-76c1-4e5c-ae3d-f4e733e72409")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR07")
@@ -3965,6 +4085,12 @@
 			(uuid "33d40182-7a0d-4c8f-924e-81e595a520db")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "J1")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "J1")
@@ -4058,6 +4184,12 @@
 			(uuid "00c1643c-36bc-46df-98d8-5828ebf66b0c")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C5")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C5")
@@ -4149,6 +4281,12 @@
 			(uuid "0f1d9c0a-05dc-4eae-899e-a08dfcf6d3fb")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C4")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C4")
@@ -4252,6 +4390,12 @@
 			(uuid "976e6dbf-62c4-4a6c-9a94-1e013630fd01")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "U1")
@@ -4345,6 +4489,12 @@
 			(uuid "51e4fb9d-7300-4ee6-a1b8-fdda5e7f9e65")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "C6")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "C6")
@@ -4423,6 +4573,12 @@
 			(uuid "9798a3d0-0be8-4b25-bcc0-f95ed43fdfb4")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR06")
@@ -4501,6 +4657,12 @@
 			(uuid "50f076bd-2d20-4995-9af1-8a20115bdfd7")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR03")
@@ -4591,6 +4753,12 @@
 			(uuid "a3ee05c6-2b9c-413a-82dd-e91cc76e7c73")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "D1")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "D1")
@@ -4669,6 +4837,12 @@
 			(uuid "4c841526-a387-453d-ae53-38e127a973a1")
 		)
 		(instances
+			(project "flight_computer_pcb"
+				(path "/1e015264-2038-437f-aea5-57eba228f07a/bceb8339-b55f-45ef-8405-c97133fd1f35"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
 			(project "power"
 				(path "/b893d5bd-5294-484e-817a-b213d9e3b5a9"
 					(reference "#PWR012")
@@ -4682,5 +4856,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
